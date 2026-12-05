@@ -7,9 +7,11 @@ ENV PYTHONUNBUFFERED=1 \
 
 WORKDIR /app
 
-# Systemabhängigkeiten. psycopg[binary] braucht nichts extra; WeasyPrint
-# (Rechnungs-PDF) braucht Pango/Cairo/GDK-Pixbuf + Schriften zur Laufzeit.
-RUN apt-get update && apt-get install -y --no-install-recommends \
+# Debian-Sicherheitsupdates bei jedem Build mitnehmen, nicht erst mit dem
+# nächsten Upstream-Rebuild von python:3.14-slim.
+RUN apt-get update \
+    && DEBIAN_FRONTEND=noninteractive apt-get upgrade -y \
+    && apt-get install -y --no-install-recommends \
     libpango-1.0-0 libpangocairo-1.0-0 libcairo2 libgdk-pixbuf-2.0-0 \
     libffi8 shared-mime-info fonts-dejavu-core \
     && rm -rf /var/lib/apt/lists/*
