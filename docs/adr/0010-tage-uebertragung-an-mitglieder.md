@@ -5,14 +5,14 @@
 Accepted (2026-06-26)
 
 > **Fachlicher Bezug:** Die zugrundeliegenden fachlichen Regeln stehen im
-> [Fachkonzept § 11 – Tage-Übertragung](../FACHKONZEPT.md#11-tage-übertragung).
+> [Fachkonzept § 13 – Tage teilen: Übertragung & Solidaritäts-Pool](../FACHKONZEPT.md#13-tage-teilen-übertragung--solidaritäts-pool).
 > Diese ADR hält die *technische* Entscheidung und ihre Abwägungen fest; die
 > Regelwerte werden dort gepflegt, nicht hier.
 
 ## Kontext
 
 Das jährliche Tage-Kontingent (kein Übertrag ins Folgejahr) ist eine fachliche
-Vorgabe (Regelwerte: Fachkonzept § 1/§ 11). In der Praxis nutzt aber nicht jedes
+Vorgabe (Regelwerte: Fachkonzept § 3/§ 13). In der Praxis nutzt aber nicht jedes
 Mitglied sein Kontingent aus, während andere mehr bräuchten. Eine Weitergabe unter
 Mitgliedern war **nicht** Teil der Buchungsregeln, ist aber ein naheliegender Wunsch.
 
@@ -28,7 +28,7 @@ Vorgabe.
   zwischen den Beteiligten zu regeln ist, dann „verbindlich übertragen“.
 - Die Übertragung bewegt Nächte **innerhalb desselben Kalenderjahres** – sie
   unterläuft die fachliche Vorgabe „kein Übertrag ins Folgejahr“ nicht
-  (Regelwerte: Fachkonzept § 11).
+  (Regelwerte: Fachkonzept § 13).
 
 ## Betrachtete Alternativen
 

@@ -5,7 +5,7 @@
 Accepted (2026-06-26)
 
 > **Fachlicher Bezug:** Die zugrundeliegenden fachlichen Regeln stehen im
-> [Fachkonzept § 14 – Rollen & Rechte](../FACHKONZEPT.md#14-rollen--rechte).
+> [Fachkonzept § 22 – Rollen & Rechte](../FACHKONZEPT.md#22-rollen--rechte).
 > Diese ADR hält die *technische* Entscheidung und ihre Abwägungen fest; die
 > Regelwerte werden dort gepflegt, nicht hier.
 
@@ -21,7 +21,7 @@ sehen soll, bekäme nicht automatisch Backend-Rechte – und umgekehrt.
 
 Zwei **getrennte Rollen** statt eines `is_staff`-Flags, definiert in
 `booking/permissions.py` – die fachliche Rollendefinition (Admin = Superuser,
-Verwaltung = Gruppe „Verwaltung“) steht in Fachkonzept § 14:
+Verwaltung = Gruppe „Verwaltung“) steht in Fachkonzept § 22:
 
 - **Admin** → `is_admin` (Django-Superuser): volles Backend `/admin/`.
 - **Verwaltung** → `is_verwaltung` (Gruppe „Verwaltung“ ODER Admin, Konstante

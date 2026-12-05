@@ -4,7 +4,7 @@
 
 Accepted (2026-06-27)
 
-> **Fachlicher Bezug:** Rollen/Konten siehe [Fachkonzept § 14 – Rollen & Rechte](../FACHKONZEPT.md#14-rollen--rechte).
+> **Fachlicher Bezug:** Rollen/Konten siehe [Fachkonzept § 21 – Zugang & Konten](../FACHKONZEPT.md#21-zugang--konten).
 > Diese ADR hält die *technische* Entscheidung und ihre Abwägungen fest.
 
 ## Kontext

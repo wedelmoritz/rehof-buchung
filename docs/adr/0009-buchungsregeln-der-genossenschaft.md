@@ -6,8 +6,8 @@ Accepted (2026-06-26) – vollständig umgesetzt: Mindestnächte überall, Paral
 und Aufenthaltsdeckel jetzt auch in der Losung (siehe „Geltungsbereich der Regeln")
 
 > **Fachlicher Bezug:** Die zugrundeliegenden fachlichen Regeln stehen im
-> [Fachkonzept § 1 – Mitglieder, Anteile & Tagebudget](../FACHKONZEPT.md#1-mitglieder-anteile--tagebudget)
-> und [§ 4 – Saison- & Buchungsregeln](../FACHKONZEPT.md#4-saison--buchungsregeln).
+> [Fachkonzept § 3 – Mitglieder, Anteile & Tagekontingent](../FACHKONZEPT.md#3-mitglieder-anteile--tagekontingent)
+> und [§ 6 – Buchungsregeln](../FACHKONZEPT.md#6-buchungsregeln).
 > Diese ADR hält die *technische* Entscheidung und ihre Abwägungen fest; die
 > Regelwerte werden dort gepflegt, nicht hier.
 
@@ -18,7 +18,7 @@ Entscheidung des Entwicklungsteams**, sondern **Vorgabe der Genossenschaft**, di
 App abbilden muss – im Wesentlichen ein **Tage-Kontingent** je Mitglied/Jahr (mit
 einem Anteil über die Wunschliste, kein Übertrag) sowie optionale **Saison-Regeln**
 je Zeitraum: Mindestnächte, Parallel-Limit gleichzeitiger Wohneinheiten und
-Aufenthaltsdeckel in Einheiten-Nächten (Regelwerte: Fachkonzept § 1 und § 4).
+Aufenthaltsdeckel in Einheiten-Nächten (Regelwerte: Fachkonzept § 3 und § 6).
 
 Konkrete Termine (Schulferien, Brückentage) verschieben sich jährlich und dürfen
 nicht im Code stehen.
@@ -37,7 +37,7 @@ Wir setzen die Vorgaben als **prüfbare Regel-Logik plus konfigurierbare Stammda
   Service materialisiert sie pro Jahr zu Daten (`services._materialized_seasons`,
   Helfer `availability.recurring_range`).
 - **Tage-Kontingent** als Budget am Mitglied/Anteil (`Member`/`Share`,
-  `night_budget`/`wish_night_budget` im Lostopf; Regelwerte: Fachkonzept § 1);
+  `night_budget`/`wish_night_budget` im Lostopf; Regelwerte: Fachkonzept § 3);
   Rest-Nächte über `booking/availability.py:remaining_nights`. Das Wunsch-Budget
   greift auch in der Losung (`lottery.Party.wish_night_budget`). Kein Übertrag, weil
   die Rechnung je Kalenderjahr neu erfolgt.

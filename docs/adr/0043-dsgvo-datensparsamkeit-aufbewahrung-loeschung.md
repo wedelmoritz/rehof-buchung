@@ -5,7 +5,7 @@
 Accepted (2026-06-27)
 
 > **Fachlicher Bezug:** Die zugrundeliegenden fachlichen Regeln stehen im
-> [Fachkonzept § 15 – Recht & Datenschutz](../FACHKONZEPT.md#15-recht--datenschutz)
+> [Fachkonzept § 23 – Recht & Datenschutz](../FACHKONZEPT.md#23-recht--datenschutz)
 > (Aufbewahrung/Löschung). Diese ADR hält die *technische* Entscheidung und ihre
 > Abwägungen fest; die Regelwerte (Fristen) werden dort gepflegt, nicht hier.
 
@@ -32,7 +32,7 @@ konfigurierbarer Fristen. Es läuft **täglich** über den bestehenden Scheduler
 
 **Fristen** als `RETENTION_*`-Konstanten in `settings.py` (per Env überschreibbar –
 bewusst kein Backend-UI, „möglichst simpel" für ein kleines Team). Die **konkreten
-Default-Fristen** stehen in Fachkonzept § 15; hier die technische Zuordnung
+Default-Fristen** stehen in Fachkonzept § 23; hier die technische Zuordnung
 Daten → Aktion (Konstanten/Modelle):
 
 | Daten | Konstante / Modell | Aktion |
@@ -48,9 +48,9 @@ Daten → Aktion (Konstanten/Modelle):
 | `axes`-Fehlversuche (`AccessAttempt`) | `RETENTION_AXES_DAYS` | löschen |
 
 > Maßgeblich sind die `RETENTION_*`-Settings in `settings.py` (per Env
-> überschreibbar); die konkreten Default-Fristen pflegt das Fachkonzept § 15.
+> überschreibbar); die konkreten Default-Fristen pflegt das Fachkonzept § 23.
 
-**Bewusst NICHT angetastet (gesetzliche Aufbewahrung, Frist: Fachkonzept § 15):** `Invoice` inkl.
+**Bewusst NICHT angetastet (gesetzliche Aufbewahrung, Frist: Fachkonzept § 23):** `Invoice` inkl.
 Empfänger-/Genossenschafts-Snapshots, `LineItem`, `Payment`, die zugehörigen
 `Allocation` und `BankTransaction`-Strukturfelder. Geschützt zusätzlich durch
 `Invoice.member/guest = PROTECT` (ein Mitglied/Gast lässt sich nicht löschen,

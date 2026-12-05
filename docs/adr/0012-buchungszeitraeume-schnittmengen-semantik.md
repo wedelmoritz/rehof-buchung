@@ -5,7 +5,7 @@
 Accepted (2026-06-26)
 
 > **Fachlicher Bezug:** Die zugrundeliegenden fachlichen Regeln stehen im
-> [Fachkonzept § 4 – Saison- & Buchungsregeln](../FACHKONZEPT.md#4-saison--buchungsregeln)
+> [Fachkonzept § 6 – Buchungsregeln](../FACHKONZEPT.md#6-buchungsregeln)
 > (Schnittmengen-Semantik). Diese ADR hält die *technische* Entscheidung und ihre
 > Abwägungen fest; die Regelwerte werden dort gepflegt, nicht hier.
 

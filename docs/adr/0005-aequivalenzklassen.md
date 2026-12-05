@@ -5,7 +5,7 @@
 Accepted (2026-06-26)
 
 > **Fachlicher Bezug:** Die zugrundeliegenden fachlichen Regeln stehen im
-> [Fachkonzept § 2 – Quartiere & Äquivalenzklassen](../FACHKONZEPT.md#2-quartiere--äquivalenzklassen).
+> [Fachkonzept § 4 – Unterkünfte & Äquivalenzklassen](../FACHKONZEPT.md#4-unterkünfte--äquivalenzklassen).
 > Diese ADR hält die *technische* Entscheidung und ihre Abwägungen fest; die
 > Regelwerte werden dort gepflegt, nicht hier.
 

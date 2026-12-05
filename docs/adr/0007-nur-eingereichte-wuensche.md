@@ -11,8 +11,8 @@ versehentliche Teilnahme liegt jetzt im bewussten Eintrag-Schritt. Der übrige T
 bleibt als Historie stehen.
 
 > **Fachlicher Bezug:** Die zugrundeliegenden fachlichen Regeln stehen im
-> [Fachkonzept § 8 – Wunschliste](../FACHKONZEPT.md#8-wunschliste) (sowie
-> [§ 5 – Losverfahren](../FACHKONZEPT.md#5-losverfahren)). Diese ADR hält die
+> [Fachkonzept § 7 – Wunschliste & Entzerrungsphase](../FACHKONZEPT.md#7-wunschliste--entzerrungsphase) (sowie
+> [§ 8 – Losverfahren](../FACHKONZEPT.md#8-losverfahren)). Diese ADR hält die
 > *technische* Entscheidung und ihre Abwägungen fest; die Regelwerte werden dort
 > gepflegt, nicht hier.
 

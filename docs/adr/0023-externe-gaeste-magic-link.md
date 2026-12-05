@@ -5,8 +5,8 @@
 Accepted (2026-06-26)
 
 > **Fachlicher Bezug:** Die zugrundeliegenden fachlichen Regeln stehen im
-> [Fachkonzept § 12 – Externe Gäste](../FACHKONZEPT.md#12-externe-gäste) sowie
-> [§ 4 – Saison- & Buchungsregeln](../FACHKONZEPT.md#4-saison--buchungsregeln)
+> [Fachkonzept § 15 – Externe Gäste](../FACHKONZEPT.md#15-externe-gäste) sowie
+> [§ 6 – Buchungsregeln](../FACHKONZEPT.md#6-buchungsregeln)
 > (Mindestaufenthalt). Diese ADR hält die *technische* Entscheidung und ihre
 > Abwägungen fest; die Regelwerte werden dort gepflegt, nicht hier.
 
@@ -25,7 +25,7 @@ Ein **öffentlicher, login-freier Buchungsweg** mit Magic-Link statt Gast-Accoun
   Magic-Link), `ExternalBooking` (Reservierung; blockiert die Verfügbarkeit;
   verknüpft mit einer `shop.Invoice`), `ExternalConfig` (Singleton: hält die
   Externen-Regelwerte – Anreise-Wochentage, Mindestnächte, Vorlauf, Anzahlung,
-  Stornostaffel, Säumniszuschlag, AGB; Regelwerte: Fachkonzept § 12).
+  Stornostaffel, Säumniszuschlag, AGB; Regelwerte: Fachkonzept § 15).
 - **Reine Regel-Logik** Django-frei in `booking/external.py` (`external_allowed`,
   `cancellation_refund`), isoliert testbar (`tests/test_beds24.py`/externe Tests).
 - **Service-Flow** im Paket `booking/services/`: `external_quote` (saisonale Preise pro
@@ -43,7 +43,7 @@ Ein **öffentlicher, login-freier Buchungsweg** mit Magic-Link statt Gast-Accoun
   aufenthalt der internen Regel (inkl. Saison) folgt oder einen eigenen festen Wert
   (`ExternalConfig.min_nights`) nutzt – berechnet über `services.external_min_nights`
   → `min_nights_for_range`. Die fachliche Regel (Default = identisch zu intern,
-  optional abweichend) steht in Fachkonzept § 4/§ 12; technisch ist hier die Naht
+  optional abweichend) steht in Fachkonzept § 6/§ 15; technisch ist hier die Naht
   zwischen Schalter und reiner Regel-Logik festgehalten.
 
 ## Betrachtete Alternativen

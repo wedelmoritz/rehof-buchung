@@ -137,7 +137,7 @@ Demo-Login nach `--reset`: Benutzername z. B. `anna0`, Passwort `demo12345`. Ohn
 | **Gast** (extern) | Magic-Link | eigene Buchung ansehen/stornieren/bezahlen, ohne Konto |
 
 Eine Person wird zur **Verwaltung**, indem man sie im Backend der Gruppe
-„Verwaltung" hinzufügt. Details in [Fachkonzept § 14](docs/FACHKONZEPT.md#14-rollen--rechte).
+„Verwaltung" hinzufügt. Details in [Fachkonzept § 22](docs/FACHKONZEPT.md#22-rollen--rechte).
 
 ---
 

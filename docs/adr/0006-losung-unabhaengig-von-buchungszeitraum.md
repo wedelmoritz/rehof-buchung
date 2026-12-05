@@ -5,8 +5,8 @@
 Accepted (2026-06-26)
 
 > **Fachlicher Bezug:** Die zugrundeliegenden fachlichen Regeln stehen im
-> [Fachkonzept § 3 – Buchungsperiode & Lebenszyklus](../FACHKONZEPT.md#3-buchungsperiode--lebenszyklus)
-> (sowie [§ 5 – Losverfahren](../FACHKONZEPT.md#5-losverfahren)). Diese ADR hält die
+> [Fachkonzept § 5 – Buchungsperiode & Lebenszyklus](../FACHKONZEPT.md#5-buchungsperiode--lebenszyklus)
+> (sowie [§ 8 – Losverfahren](../FACHKONZEPT.md#8-losverfahren)). Diese ADR hält die
 > *technische* Entscheidung und ihre Abwägungen fest; die Regelwerte werden dort
 > gepflegt, nicht hier.
 

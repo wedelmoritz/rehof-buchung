@@ -10,7 +10,7 @@ Genossenschaft mit ihrem Steuerberater fest, bevor das System produktiv geht.
 > steuerliche Beratung.
 
 > **Fachlicher Bezug:** Die zugrundeliegenden fachlichen Regeln stehen im
-> [Fachkonzept § 13 – Rechnungen, Zahlung & Steuer](../FACHKONZEPT.md#13-rechnungen-zahlung--steuer)
+> [Fachkonzept § 17 – Rechnungen, Zahlung & Steuer](../FACHKONZEPT.md#17-rechnungen-zahlung--steuer)
 > (Umsatzsteuer: Regelbesteuerung vs. § 19). Diese ADR hält die *technische*
 > Entscheidung und ihre Abwägungen fest; die Regelwerte (Steuersätze, § 19) werden
 > dort gepflegt, nicht hier.
@@ -44,7 +44,7 @@ Auswahl 7/19), je Rechnungsposition `LineItem.vat_rate`, die `Invoice` weist die
    („Fallbeileffekt"). Dann **kein** MwSt-Ausweis, Pflichthinweis „Gemäß §19 UStG von
    der Umsatzsteuer befreit", **kein** Vorsteuerabzug. **Achtung §14c UStG:** Wird
    irrtümlich MwSt ausgewiesen, schuldet die eG sie trotzdem.
-3. **Steuersätze bei Regelbesteuerung** (Regelwerte/Sätze: Fachkonzept § 13):
+3. **Steuersätze bei Regelbesteuerung** (Regelwerte/Sätze: Fachkonzept § 17):
    Lebensmittel/Beherbergung ermäßigt (§12 Abs. 2 Nr. 1 + Anlage 2 bzw. Nr. 11),
    Non-Food/Zusatzleistungen voll, separat auf der Rechnung; langfristige Vermietung
    > 6 Monate **steuerfrei** (§4 Nr. 12a) – hier nicht einschlägig.
