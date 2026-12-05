@@ -5,7 +5,7 @@
 Accepted (2026-06-26)
 
 > **Fachlicher Bezug:** Die zugrundeliegenden fachlichen Regeln stehen im
-> [Fachkonzept § 6 – Karma (Ausgleichsfaktor)](../FACHKONZEPT.md#6-karma-ausgleichsfaktor).
+> [Fachkonzept § 9 – Ausgleichsfaktor (Karma)](../FACHKONZEPT.md#9-ausgleichsfaktor-karma).
 > Diese ADR hält die *technische* Entscheidung und ihre Abwägungen fest; die
 > Regelwerte werden dort gepflegt, nicht hier.
 
@@ -24,7 +24,7 @@ nächsten Losung erhöht. Umgesetzt in `booking/lottery.py:run_lottery`
 
 - Die Fortschreibung (Start, Schritt pro echtem Verlust, Deckel, Reset bei Gewinn
   eines umkämpften Slots) ist über Parameter steuerbar: `factor_step`, `factor_cap`,
-  `reset_on_contested_win` (Regelwerte: Fachkonzept § 6).
+  `reset_on_contested_win` (Regelwerte: Fachkonzept § 9).
 - **Budget-bedingtes Aussetzen ist KEIN Verlust** (`budget_skip`, Zeilen ~246–255)
   und verändert das Karma nicht – wer sein Kontingent ausgeschöpft hat, hat seinen
   Anteil bekommen.

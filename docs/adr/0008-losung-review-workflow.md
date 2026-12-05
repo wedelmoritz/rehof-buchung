@@ -5,7 +5,7 @@
 Accepted (2026-06-26)
 
 > **Fachlicher Bezug:** Die zugrundeliegenden fachlichen Regeln stehen im
-> [Fachkonzept § 7 – Losungs-Workflow (Review)](../FACHKONZEPT.md#7-losungs-workflow-review).
+> [Fachkonzept § 10 – Losungs-Workflow: Prüfung, Bestätigung, Nacharbeit](../FACHKONZEPT.md#10-losungs-workflow-prüfung-bestätigung-nacharbeit).
 > Diese ADR hält die *technische* Entscheidung und ihre Abwägungen fest; die
 > Regelwerte werden dort gepflegt, nicht hier.
 

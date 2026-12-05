@@ -2509,8 +2509,14 @@ class KurzfristVerwirkungTests(UseCaseBase):
         y = self.today.year
         s = self.today + timedelta(days=40)     # > 14 Tage
         e = s + timedelta(days=3)
+        # Ab Ende November liegt s im Folgejahr: dessen Zeitraum ebenfalls öffnen
+        # und das Budget des Anreise-Jahres prüfen (Buchung zählt im Anreise-Jahr).
+        y = s.year
+        if y != self.today.year:
+            self.open_full_year_window(y)
         base = self.alice.effective_annual_budget(y)
-        a, _ = svc.book_spontaneous(self.alice, self.k1, s, e)
+        a, err = svc.book_spontaneous(self.alice, self.k1, s, e)
+        self.assertIsNotNone(a, err)
         svc.cancel_allocation(self.alice, a.id)
         self.assertEqual(self.alice.effective_annual_budget(y), base)   # Tage zurück
         self.assertFalse(ForfeitedNights.objects.filter(member=self.alice).exists())

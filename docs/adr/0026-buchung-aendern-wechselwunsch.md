@@ -5,7 +5,7 @@
 Accepted (2026-06-26)
 
 > **Fachlicher Bezug:** Die zugrundeliegenden fachlichen Regeln stehen im
-> [Fachkonzept § 10 – Buchung ändern, Warteliste & Wechselwunsch](../FACHKONZEPT.md#10-buchung-ändern-warteliste--wechselwunsch).
+> [Fachkonzept § 12 – Buchungen ändern, stornieren & tauschen](../FACHKONZEPT.md#12-buchungen-ändern-stornieren--tauschen).
 > Diese ADR hält die *technische* Entscheidung und ihre Abwägungen fest; die
 > Regelwerte werden dort gepflegt, nicht hier.
 
@@ -24,7 +24,7 @@ bestätigter Vorgang.
 - **Ändern:** `services.adjust_allocation` (Paket `booking/services/`) deckt
   Zeitraum, **Unterkunft-Wechsel** (nur freie – `free_quarters_for`) und
   **Personenzahl** ab; die Regeln für Verlängern/Verkürzen/Wechsel (inkl. der
-  7-Tage-Frist beim reinen Verkürzen) stehen in Fachkonzept § 10. Frei werdende
+  7-Tage-Frist beim reinen Verkürzen) stehen in Fachkonzept § 12. Frei werdende
   Nächte lösen „spontan frei an alle“ aus (ADR 0025).
 - **Wechselwunsch:** `services.create_swap_request`/`respond_swap_request`, Modell
   `models.SwapRequest`. Bewusst **auch bei bloßer Überlappung** möglich – mit Hinweis;

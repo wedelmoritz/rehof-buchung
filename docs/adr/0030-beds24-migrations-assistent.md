@@ -5,7 +5,7 @@
 Accepted (2026-06-26)
 
 > **Fachlicher Bezug:** Die zugrundeliegenden fachlichen Regeln stehen im
-> [Fachkonzept § 12 – Externe Gäste](../FACHKONZEPT.md#12-externe-gäste)
+> [Fachkonzept § 20 – Verwaltung & Betrieb](../FACHKONZEPT.md#20-verwaltung--betrieb)
 > (Migration bestehender Buchungen). Diese ADR hält die *technische* Entscheidung und
 > ihre Abwägungen fest; die Regelwerte werden dort gepflegt, nicht hier.
 

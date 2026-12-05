@@ -4,7 +4,7 @@
 
 Accepted (2026-06-28)
 
-> **Fachlicher Bezug:** Losverfahren siehe [Fachkonzept – Losverfahren](../FACHKONZEPT.md).
+> **Fachlicher Bezug:** Losverfahren siehe [Fachkonzept § 8.7 – Verifizierbarkeit](../FACHKONZEPT.md#87-verifizierbarkeit-commit-reveal).
 > Diese ADR hält die *technische* Entscheidung und ihre Abwägungen fest.
 
 ## Kontext

@@ -4,7 +4,7 @@
 
 Accepted (2026-07-02)
 
-> Präzisiert die beim Buchen mitbuchbaren Dienstleistungen (ADR 0075/Fachkonzept § 9/13).
+> Präzisiert die beim Buchen mitbuchbaren Dienstleistungen (ADR 0075/Fachkonzept § 11/§ 16).
 
 ## Kontext
 

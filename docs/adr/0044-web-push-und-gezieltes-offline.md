@@ -5,7 +5,7 @@
 Accepted (2026-06-27)
 
 > **Fachlicher Bezug:** Die zugrundeliegenden fachlichen Regeln stehen im
-> [Fachkonzept § 16 – Benachrichtigungen](../FACHKONZEPT.md#16-benachrichtigungen)
+> [Fachkonzept § 19 – Benachrichtigungen & Kommunikation](../FACHKONZEPT.md#19-benachrichtigungen--kommunikation)
 > (Web-Push). Diese ADR hält die *technische* Entscheidung und ihre Abwägungen fest;
 > die Regelwerte werden dort gepflegt, nicht hier.
 

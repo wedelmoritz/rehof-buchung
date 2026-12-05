@@ -45,14 +45,30 @@ def _no_remote_fetcher(url, *args, **kwargs):
     `data:`-URIs). Das Rechnungs-PDF referenziert ohnehin keine externen
     Ressourcen; so kann selbst eingeschleuster Inhalt WeasyPrint nicht zu einem
     Abruf interner URLs verleiten (SSRF-Schutz, ADR 0061)."""
-    if url.startswith("data:"):
+    if not url.startswith("data:"):
+        raise ValueError(f"Externer Ressourcen-Abruf im PDF blockiert: {url}")
+    try:
+        from weasyprint.urls import URLFetcher  # noqa: F401  (WeasyPrint ≥ 68)
+    except ImportError:                             # ältere Versionen
         from weasyprint.urls import default_url_fetcher
         return default_url_fetcher(url, *args, **kwargs)
-    raise ValueError(f"Externer Ressourcen-Abruf im Rechnungs-PDF blockiert: {url}")
+    return safe_url_fetcher().fetch(url)
+
+
+def safe_url_fetcher():
+    """Versionsfester Fetcher für ``HTML(url_fetcher=…)``, der nur ``data:``
+    erlaubt. Ab WeasyPrint 70 muss das ein ``URLFetcher``-Objekt sein (eine
+    reine Funktion bricht dort, ``default_url_fetcher`` gibt es nicht mehr);
+    vor 68 gibt es die Klasse nicht → Rückfall auf die Funktion."""
+    try:
+        from weasyprint.urls import URLFetcher
+    except ImportError:
+        return _no_remote_fetcher
+    return URLFetcher(allowed_protocols={"data"}, allow_redirects=False)
 
 
 def invoice_pdf_bytes(invoice: Invoice) -> bytes:
     """Rendert die Rechnung als PDF. Wirft, wenn WeasyPrint/native Libs fehlen."""
     from weasyprint import HTML
     return HTML(string=invoice_html(invoice),
-                url_fetcher=_no_remote_fetcher).write_pdf()
+                url_fetcher=safe_url_fetcher()).write_pdf()

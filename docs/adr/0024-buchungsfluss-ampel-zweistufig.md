@@ -5,7 +5,7 @@
 Accepted (2026-06-26)
 
 > **Fachlicher Bezug:** Die zugrundeliegenden fachlichen Regeln stehen im
-> [Fachkonzept § 9 – Buchung: Spontanbuchung & Buchungsfluss](../FACHKONZEPT.md#9-buchung-spontanbuchung--buchungsfluss).
+> [Fachkonzept § 11 – Spontanbuchung](../FACHKONZEPT.md#11-spontanbuchung).
 > Diese ADR hält die *technische* Entscheidung und ihre Abwägungen fest; die
 > Regelwerte werden dort gepflegt, nicht hier.
 

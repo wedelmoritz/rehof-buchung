@@ -9,7 +9,7 @@ Accepted (2026-06-27)
 > Genossenschaft die Bewertung durch ihren Steuerberater bestätigen lassen.
 
 > **Fachlicher Bezug:** Die zugrundeliegenden fachlichen Regeln stehen im
-> [Fachkonzept § 13 – Rechnungen, Zahlung & Steuer](../FACHKONZEPT.md#13-rechnungen-zahlung--steuer)
+> [Fachkonzept § 17 – Rechnungen, Zahlung & Steuer](../FACHKONZEPT.md#17-rechnungen-zahlung--steuer)
 > (Abrechnung ohne TSE). Diese ADR hält die *technische* Entscheidung und ihre
 > Abwägungen fest; die Regelwerte werden dort gepflegt, nicht hier.
 

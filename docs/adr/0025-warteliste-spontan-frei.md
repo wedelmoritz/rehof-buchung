@@ -5,8 +5,8 @@
 Accepted (2026-06-26)
 
 > **Fachlicher Bezug:** Die zugrundeliegenden fachlichen Regeln stehen im
-> [Fachkonzept § 10 – Buchung ändern, Warteliste & Wechselwunsch](../FACHKONZEPT.md#10-buchung-ändern-warteliste--wechselwunsch)
-> sowie [§ 16 – Benachrichtigungen](../FACHKONZEPT.md#16-benachrichtigungen).
+> [Fachkonzept § 12 – Buchungen ändern, stornieren & tauschen](../FACHKONZEPT.md#12-buchungen-ändern-stornieren--tauschen)
+> sowie [§ 19 – Benachrichtigungen & Kommunikation](../FACHKONZEPT.md#19-benachrichtigungen--kommunikation).
 > Diese ADR hält die *technische* Entscheidung und ihre Abwägungen fest; die
 > Regelwerte werden dort gepflegt, nicht hier.
 
@@ -30,7 +30,7 @@ Eine **Warteliste** plus aktive Benachrichtigung bei frei werdenden Slots.
 - **Kurzfristig frei durch Verkürzen/Quartier-Wechsel:**
   `_broadcast_spontaneously_free` meldet das frei gewordene Quartier **an alle**
   Mitglieder (In-App) + E-Mail an die Warteliste. Die fachlichen Regeln (u. a. die
-  7-Tage-Frist beim reinen Verkürzen) stehen in Fachkonzept § 10 (technisch in
+  7-Tage-Frist beim reinen Verkürzen) stehen in Fachkonzept § 12 (technisch in
   ADR 0026).
 
 ## Betrachtete Alternativen

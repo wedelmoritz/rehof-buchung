@@ -8,7 +8,7 @@ Accepted (2026-06-27)
 > Genossenschaft inhaltlich verantworten, ggf. mit anwaltlicher Prüfung.
 
 > **Fachlicher Bezug:** Die zugrundeliegenden fachlichen Regeln stehen im
-> [Fachkonzept § 15 – Recht & Datenschutz](../FACHKONZEPT.md#15-recht--datenschutz).
+> [Fachkonzept § 23 – Recht & Datenschutz](../FACHKONZEPT.md#23-recht--datenschutz).
 > Diese ADR hält die *technische* Entscheidung und ihre Abwägungen fest; die
 > Regelwerte werden dort gepflegt, nicht hier.
 

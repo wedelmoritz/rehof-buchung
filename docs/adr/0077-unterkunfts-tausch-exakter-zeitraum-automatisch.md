@@ -4,7 +4,7 @@
 
 Accepted (2026-07-01)
 
-> Verfeinert den Wechselwunsch aus dem Buchungs-Ändern-Bereich (ADR 0024/Fachkonzept § 10).
+> Verfeinert den Wechselwunsch aus dem Buchungs-Ändern-Bereich (ADR 0024/Fachkonzept § 12).
 
 ## Kontext
 

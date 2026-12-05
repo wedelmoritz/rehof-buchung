@@ -33,18 +33,9 @@ def weasyprint_available() -> bool:
         return False
 
 
-def _no_remote_fetcher(url, *args, **kwargs):
-    """URL-Fetcher, der KEINE Netz-/Datei-Abrufe zulässt (nur ``data:``-URIs) –
-    SSRF-Schutz analog zum Rechnungs-PDF (ADR 0061). Der Plan referenziert ohnehin
-    keine externen Ressourcen."""
-    if url.startswith("data:"):
-        from weasyprint.urls import default_url_fetcher
-        return default_url_fetcher(url, *args, **kwargs)
-    raise ValueError(f"Externer Ressourcen-Abruf im Plan-PDF blockiert: {url}")
-
-
 def plan_pdf_bytes(anchor: date, span_days: int, management: bool = True) -> bytes:
     """Rendert den Belegungsplan als PDF. Wirft, wenn WeasyPrint/native Libs fehlen."""
     from weasyprint import HTML
+    from shop.pdf import safe_url_fetcher  # nur data:-URIs (SSRF-Schutz, ADR 0061)
     html = plan_print_html(anchor, span_days, management=management)
-    return HTML(string=html, url_fetcher=_no_remote_fetcher).write_pdf()
+    return HTML(string=html, url_fetcher=safe_url_fetcher()).write_pdf()

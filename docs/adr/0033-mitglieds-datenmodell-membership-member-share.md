@@ -5,7 +5,7 @@
 Accepted (2026-06-26)
 
 > **Fachlicher Bezug:** Die zugrundeliegenden fachlichen Regeln stehen im
-> [Fachkonzept § 1 – Mitglieder, Anteile & Tagebudget](../FACHKONZEPT.md#1-mitglieder-anteile--tagebudget).
+> [Fachkonzept § 3 – Mitglieder, Anteile & Tagekontingent](../FACHKONZEPT.md#3-mitglieder-anteile--tagekontingent).
 > Diese ADR hält die *technische* Entscheidung und ihre Abwägungen fest; die
 > Regelwerte werden dort gepflegt, nicht hier.
 

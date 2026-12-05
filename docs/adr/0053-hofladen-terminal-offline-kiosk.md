@@ -5,7 +5,8 @@
 Accepted (2026-06-27)
 
 > **Fachlicher Bezug:** Rechnungen/Monatsrechnung siehe
-> [Fachkonzept § 13](../FACHKONZEPT.md#13-rechnungen-zahlung--steuer); die
+> [Fachkonzept § 16](../FACHKONZEPT.md#16-hofladen--dienstleistungen) und
+> [§ 17](../FACHKONZEPT.md#17-rechnungen-zahlung--steuer); die
 > Abwägung der Gesamt-Idee steht in [`HOFLADEN-KIOSK-KONZEPT.md`](../HOFLADEN-KIOSK-KONZEPT.md).
 > Diese ADR hält die *technische* Umsetzung und ihre Abwägungen fest.
 
