@@ -1,5 +1,10 @@
 # Fachkonzept – Re:Hof-App (Quartier-Buchung, Hofladen & Verwaltung)
 
+> **Status: Diskussionsgrundlage.** Dieses Dokument beschreibt den Stand des
+> Prototyps, nicht beschlossene Regeln. Was davon gilt, entscheiden Genossenschaft,
+> Buchungsdelegation und Betriebsleitung. Regeln wie Karma oder der
+> Solidaritäts-Pool sind Vorschläge.
+
 | | |
 |---|---|
 | **Dokument** | Fachkonzept der Re:Hof-App |
@@ -74,8 +79,8 @@
 
 ### 1.1 Zweck
 
-Dieses Dokument ist die **maßgebliche Beschreibung der fachlichen Regeln** der
-Re:Hof-App: *was* gilt, *wie* die Funktionen aus Sicht der Nutzer:innen ablaufen und
+Dieses Dokument ist die **zentrale Beschreibung der fachlichen Regeln**, wie sie im
+Prototyp der Re:Hof-App umgesetzt sind (Status siehe Hinweis oben): *was* gilt, *wie* die Funktionen aus Sicht der Nutzer:innen ablaufen und
 *warum* – aus Sicht der Genossenschaft, nicht der Technik. Konkrete Werte
 (Tagekontingent, Karma-Schritt, Fristen, Steuersätze …) stehen **hier**; andere
 Dokumente verweisen darauf.
