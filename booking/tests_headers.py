@@ -69,3 +69,16 @@ class WeasyPrintFetcherTests(TestCase):
         # daher nur prüfen, dass ein Ergebnis OHNE Ausnahme zurückkommt.
         got = _no_remote_fetcher("data:text/plain;base64,aGFsbG8=")
         self.assertIsNotNone(got)
+
+    def test_safe_url_fetcher_blockt_extern(self):
+        # Der an WeasyPrint übergebene Fetcher (ab v70 ein URLFetcher-Objekt)
+        # muss Netz- und Datei-Abrufe selbst blockieren.
+        from shop.pdf import weasyprint_available, safe_url_fetcher
+        if not weasyprint_available():
+            self.skipTest("WeasyPrint/native Libs nicht installiert")
+        f = safe_url_fetcher()
+        fetch = getattr(f, "fetch", f)
+        for url in ("https://169.254.169.254/latest/meta-data/", "file:///etc/passwd"):
+            with self.assertRaises(ValueError):
+                fetch(url)
+        self.assertIsNotNone(fetch("data:text/plain;base64,aGFsbG8="))
